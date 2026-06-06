@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@plugin "@midudev/tailwind-animations";
+
+.social-icons{
+    @apply p-2 size-12 sm:size-16 w-12 h-12 flex items-center justify-center rounded-full hover:scale-110 transition-transform;
+}
+
+@font-face{
+    font-family: 'Minecraft';
+    src: url('./assets/MinecraftTen-VGORe.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: swap;
+}
+
+@theme{
+    --font-mono: 'Minecraft', monospace;
+    --font-display: 'Minecraft';
+}
